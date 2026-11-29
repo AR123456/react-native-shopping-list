@@ -1,5 +1,5 @@
 // TBD content
-import { Pressable, Text } from "react-native";
+import { Pressable, Text, ScrollView } from "react-native";
 import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
@@ -8,8 +8,8 @@ export default function ListScreen() {
   const { signOut } = useClerk();
 
   return (
-    <SafeAreaView className="flex-1 justify-center gap-3 p-5">
-      <Text className="mb-4 text-xl font-semibold">Welcome</Text>
+    <ScrollView className="flex-1 justify-center gap-3 p-5">
+      {/* <Text className="mb-4 text-xl font-semibold">Welcome</Text>
       <Show when="signed-out">
         <Link href="/(auth)/sign-in">
           <Text>Sign in</Text>
@@ -28,7 +28,7 @@ export default function ListScreen() {
         >
           <Text className="text-base font-semibold text-white">Sign Out</Text>
         </Pressable>
-      </Show>
-    </SafeAreaView>
+      </Show> */}
+    </ScrollView>
   );
 }
