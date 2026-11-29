@@ -14,6 +14,7 @@ export default function ListScreen() {
       showsVerticalScrollIndicator={false}
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
+      <Text> Hey !</Text>
       {/* <TabScreenBackground />
 
       <ListHeroCard />
