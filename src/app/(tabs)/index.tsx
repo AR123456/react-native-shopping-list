@@ -8,27 +8,27 @@ export default function ListScreen() {
   const { signOut } = useClerk();
 
   return (
-    <ScrollView className="flex-1 justify-center gap-3 p-5">
-      {/* <Text className="mb-4 text-xl font-semibold">Welcome</Text>
-      <Show when="signed-out">
-        <Link href="/(auth)/sign-in">
-          <Text>Sign in</Text>
-        </Link>
-        <Link href="/(auth)/sign-up">
-          <Text className="text-base text-blue-600">Sign up</Text>
-        </Link>
-      </Show>
-      <Show when="signed-in">
-        <Text className="text-base">
-          Hello user {user?.primaryEmailAddress?.emailAddress}
+    <ScrollView className="flex-1 bg-background py-4">
+       className="flex-1 bg-background py-4"
+      showsVerticalScrollIndicator={false}
+      contentContainerStyle={{ padding: 20, gap: 14 }}
+    >
+      <TabScreenBackground />
+
+      <ListHeroCard />
+
+      <View className="flex-row items-center justify-between px-1">
+        <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
+          Shopping items
         </Text>
-        <Pressable
-          onPress={() => signOut()}
-          className="items-center rounded-lg bg-blue-600 p-3 active:bg-blue-700"
-        >
-          <Text className="text-base font-semibold text-white">Sign Out</Text>
-        </Pressable>
-      </Show> */}
+        <Text className="text-sm text-muted-foreground">{pendingItems.length} active</Text>
+      </View>
+
+      {pendingItems.map((item) => (
+        <PendingItemCard key={item.id} item={item} />
+      ))}
+
+      <CompletedItems />
     </ScrollView>
   );
 }
