@@ -3,7 +3,7 @@ import { Pressable, Text } from "react-native";
 import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
-export default function Page() {
+export default function ListScreen() {
   const { user } = useUser();
   const { signOut } = useClerk();
 
