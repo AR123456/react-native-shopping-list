@@ -3,6 +3,7 @@ import { Pressable, Text, ScrollView } from "react-native";
 import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
+import TabsScreenBackground from "../components/TabsScreenBackground";
 export default function ListScreen() {
   const { user } = useUser();
   const { signOut } = useClerk();
@@ -15,8 +16,9 @@ export default function ListScreen() {
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
       <Text> Hey !</Text>
+      <TabsScreenBackground />
       {/* a container component  */}
-      {/* <TabScreenBackground /> */}
+      {/* */}
 
       {/* <ListHeroCard />
 
