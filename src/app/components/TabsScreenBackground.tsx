@@ -4,9 +4,12 @@ import React from "react";
 
 const TabsScreenBackground = () => {
   return (
-    <View>
-      <Text>TabsScreenBackground</Text>
-    </View>
+    <>
+      <View
+        pointerEvents="none"
+        className="absolute -left-24 -top-10 h-64 w64 rounded-full bg-accent"
+      />
+    </>
   );
 };
 
