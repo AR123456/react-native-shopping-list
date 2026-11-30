@@ -15,9 +15,10 @@ export default function ListScreen() {
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
       <Text> Hey !</Text>
-      {/* <TabScreenBackground />
+      {/* a container component  */}
+      {/* <TabScreenBackground /> */}
 
-      <ListHeroCard />
+      {/* <ListHeroCard />
 
       <View className="flex-row items-center justify-between px-1">
         <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
