@@ -3,6 +3,7 @@ import { View, Text } from "react-native";
 import React from "react";
 
 const TabsScreenBackground = () => {
+  // just a couple of circles native wind css
   return (
     <>
       <View
