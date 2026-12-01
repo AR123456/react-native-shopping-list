@@ -4,7 +4,9 @@ import React from "react";
 const ListHeroCard = () => {
   return (
     <View>
-      <Text>ListHeroCard</Text>
+      <Text className="text-sm font-semibold uppercase tracking-[1px] text-primary-foreground/70">
+        Today
+      </Text>
     </View>
   );
 };
