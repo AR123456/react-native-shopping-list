@@ -4,6 +4,7 @@ import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
 import TabsScreenBackground from "../components/TabsScreenBackground";
+import ListHeroCard from "../components/list/ListHeroCard";
 export default function ListScreen() {
   const { user } = useUser();
   const { signOut } = useClerk();
@@ -17,10 +18,11 @@ export default function ListScreen() {
     >
       <Text> Hey !</Text>
       <TabsScreenBackground />
+      <ListHeroCard />
       {/* a container component  */}
       {/* */}
 
-      {/* <ListHeroCard />
+      {/* 
 
       <View className="flex-row items-center justify-between px-1">
         <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
