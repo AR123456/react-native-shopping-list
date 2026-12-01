@@ -3,9 +3,12 @@ import React from "react";
 
 const ListHeroCard = () => {
   return (
-    <View>
+    <View className="rounded-3xl bg-primary p-5">
       <Text className="text-sm font-semibold uppercase tracking-[1px] text-primary-foreground/70">
         Today
+      </Text>
+      <Text className="mt-1 text-3xl font-extrabold text-primary-foreground">
+        Your Grocery Board
       </Text>
     </View>
   );
