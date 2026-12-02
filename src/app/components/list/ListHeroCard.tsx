@@ -13,6 +13,11 @@ const ListHeroCard = () => {
       <Text className="mt-1 text-sm text-primary-foreground/80">
         pending - completed
       </Text>
+      <View>
+        <View>
+          <Text>completion rate representation</Text>
+        </View>
+      </View>
     </View>
   );
 };
