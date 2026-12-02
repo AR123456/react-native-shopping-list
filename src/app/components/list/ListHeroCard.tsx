@@ -1,7 +1,11 @@
+import { useGroceryStore } from "@/store/grocery-store";
 import { View, Text } from "react-native";
 import React from "react";
 
 const ListHeroCard = () => {
+  // get stuff from store
+  const { items } = useGroceryStore();
+
   return (
     <View className="rounded-3xl bg-primary p-5">
       <Text className="text-sm font-semibold uppercase tracking-[1px] text-primary-foreground/70">
