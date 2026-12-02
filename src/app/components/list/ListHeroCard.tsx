@@ -5,6 +5,8 @@ import React from "react";
 const ListHeroCard = () => {
   // get stuff from store
   const { items } = useGroceryStore();
+  const completedCount = items.filter((item) => item.purchased).length;
+  const pendingCount = items.length - completedCount;
 
   return (
     <View className="rounded-3xl bg-primary p-5">
