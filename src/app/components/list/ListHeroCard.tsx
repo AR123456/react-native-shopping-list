@@ -20,7 +20,7 @@ const ListHeroCard = () => {
         Your Grocery Board
       </Text>
       <Text className="mt-1 text-sm text-primary-foreground/80">
-        pending - completed
+        {pendingCount} pending - {completedCount} completed
       </Text>
       <View className="mt-4 overflow-hidden rounded-full bg-white/50">
         <View className="h-2 rounded-full bg-secondary" />
