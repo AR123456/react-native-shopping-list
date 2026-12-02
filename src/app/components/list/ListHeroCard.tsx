@@ -7,6 +7,9 @@ const ListHeroCard = () => {
   const { items } = useGroceryStore();
   const completedCount = items.filter((item) => item.purchased).length;
   const pendingCount = items.length - completedCount;
+  const completionRate = items.length
+    ? Math.round((completedCount / items.length) * 100)
+    : 0;
 
   return (
     <View className="rounded-3xl bg-primary p-5">
