@@ -16,7 +16,6 @@ export default function ListScreen() {
   return (
     <ScrollView
       className="flex-1 bg-background py-4"
-
       showsVerticalScrollIndicator={false}
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
@@ -28,7 +27,9 @@ export default function ListScreen() {
         <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
           Shopping items
         </Text>
-        <Text className="text-sm text-muted-foreground">active</Text>
+        <Text className="text-sm text-muted-foreground">
+          {pendingItems.length} active
+        </Text>
       </View>
 
       {/* 
