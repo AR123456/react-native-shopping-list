@@ -1,4 +1,5 @@
 // TBD content
+import { useGroceryStore } from "@/store/grocery-store";
 import { Pressable, Text, ScrollView, View } from "react-native";
 import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
@@ -8,7 +9,10 @@ import ListHeroCard from "../components/list/ListHeroCard";
 export default function ListScreen() {
   // const { user } = useUser();
   // const { signOut } = useClerk();
-  const pendingItems;
+  // get stuff from store
+  const { items } = useGroceryStore();
+  // items not yet purchased
+  const pendingItems = items.filter((item) => !item.purchased);
   return (
     <ScrollView
       className="flex-1 bg-background py-4"
