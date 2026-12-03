@@ -1,14 +1,14 @@
 // TBD content
-import { Pressable, Text, ScrollView } from "react-native";
+import { Pressable, Text, ScrollView, View } from "react-native";
 import { Link } from "expo-router";
 import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
 import TabsScreenBackground from "../components/TabsScreenBackground";
 import ListHeroCard from "../components/list/ListHeroCard";
 export default function ListScreen() {
-  const { user } = useUser();
-  const { signOut } = useClerk();
-
+  // const { user } = useUser();
+  // const { signOut } = useClerk();
+  const pendingItems;
   return (
     <ScrollView
       className="flex-1 bg-background py-4"
@@ -19,17 +19,17 @@ export default function ListScreen() {
       <Text> Hey !</Text>
       <TabsScreenBackground />
       <ListHeroCard />
-      {/* a container component  */}
-      {/* */}
-
-      {/* 
-
+      {/* show active items  */}
       <View className="flex-row items-center justify-between px-1">
         <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
           Shopping items
         </Text>
-        <Text className="text-sm text-muted-foreground">{pendingItems.length} active</Text>
+        <Text className="text-sm text-muted-foreground">active</Text>
       </View>
+
+      {/* 
+
+    
 
       {pendingItems.map((item) => (
         <PendingItemCard key={item.id} item={item} />
