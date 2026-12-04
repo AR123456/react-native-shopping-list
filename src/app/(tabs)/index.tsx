@@ -31,7 +31,7 @@ export default function ListScreen() {
           {pendingItems.length} active
         </Text>
       </View>
-
+      {/* show a list of item cards  */}
       {/* 
 
     
