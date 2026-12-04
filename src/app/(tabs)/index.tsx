@@ -6,6 +6,7 @@ import { Show, useClerk, useUser } from "@clerk/expo";
 import { SafeAreaView } from "react-native-safe-area-context";
 import TabsScreenBackground from "../components/TabsScreenBackground";
 import ListHeroCard from "../components/list/ListHeroCard";
+import PendingItemCard from "../components/list/PendingItemCard";
 export default function ListScreen() {
   // const { user } = useUser();
   // const { signOut } = useClerk();
@@ -32,6 +33,10 @@ export default function ListScreen() {
         </Text>
       </View>
       {/* show a list of item cards  */}
+      {pendingItems.map((item) => (
+        <PendingItemCard key={item.id} item={item} />
+      ))}
+
       {/* 
 
     
