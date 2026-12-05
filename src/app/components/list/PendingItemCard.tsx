@@ -4,6 +4,7 @@ import { View, Text } from "react-native";
 import React from "react";
 
 const PendingItemCard = ({ item }: { item: GroceryItem }) => {
+  const { removeItem, updateQuantity, togglePurchased } = useGroceryStore();
   return (
     <View>
       <Text>PendingItemsCard</Text>
