@@ -2,7 +2,12 @@
 import { GroceryItem, useGroceryStore } from "@/store/grocery-store";
 import { View, Text } from "react-native";
 import React from "react";
-
+// dynamically change backgroun of priority pill
+const priorityPillBg = {
+  low: "bg-priority-low",
+  medium: "bg-priority-medium",
+  high: "bg-priority-high",
+};
 const PendingItemCard = ({ item }: { item: GroceryItem }) => {
   const { removeItem, updateQuantity, togglePurchased } = useGroceryStore();
   return (
