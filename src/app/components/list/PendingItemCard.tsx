@@ -8,6 +8,11 @@ const priorityPillBg = {
   medium: "bg-priority-medium",
   high: "bg-priority-high",
 };
+const priorityPillText = {
+  low: "text-priority-low-foreground",
+  medium: "text-priority-medium-foreground",
+  high: "text-priority-high-foreground",
+};
 const PendingItemCard = ({ item }: { item: GroceryItem }) => {
   const { removeItem, updateQuantity, togglePurchased } = useGroceryStore();
   return (
