@@ -19,6 +19,8 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       <View className="flex-row items-start gap-3">
+        <Pressable></Pressable>
+
         <Text>PendingItemsCard</Text>
       </View>
     </View>
