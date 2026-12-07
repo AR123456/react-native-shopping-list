@@ -1,7 +1,7 @@
 // to display each item with ability to mark it with needed stuff
 import { GroceryItem, useGroceryStore } from "@/store/grocery-store";
 import { FontAwesome6 } from "@expo/vector-icons";
-import { View, Text, Pressable } from "react-native";
+import { View, Text } from "react-native";
 import React from "react";
 // dynamically change backgroun of priority pill - class names
 const priorityPillBg = {
@@ -18,9 +18,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
   const { removeItem, updateQuantity, togglePurchased } = useGroceryStore();
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
-      <View className="flex-row items-start gap-3">
-        <Text>PendingItemsCard</Text>
-      </View>
+      <Text>PendingItemsCard</Text>
     </View>
   );
 };
