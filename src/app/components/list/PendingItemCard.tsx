@@ -1,5 +1,6 @@
 // to display each item with ability to mark it with needed stuff
 import { GroceryItem, useGroceryStore } from "@/store/grocery-store";
+import { FontAwesome6 } from "@expo/vector-icons";
 import { View, Text } from "react-native";
 import React from "react";
 // dynamically change backgroun of priority pill - class names
