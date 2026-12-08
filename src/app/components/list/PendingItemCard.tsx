@@ -30,8 +30,15 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
             </Text>
             <View
               className={`rounded-full px-3 py-1 ${priorityPillBg[item.priority]}`}
-            ></View>
+            >
+              <Text
+                className={`text-xs font-bold uppercase ${priorityPillText[item.priority]}`}
+              >
+                {item.priority}
+              </Text>
+            </View>
           </View>
+          <View></View>
         </View>
         <Text>PendingItemsCard</Text>
       </View>
