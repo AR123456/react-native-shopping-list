@@ -21,7 +21,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
       <View className="flex-row items-start gap-3">
         <Pressable
           className="mt-1 size-6 items-center justify-center rounded-full border-2 border-border bg-card"
-          onPress={() => {}}
+          onPress={() => togglePurchased(item.id)}
         ></Pressable>
 
         <Text>PendingItemsCard</Text>
