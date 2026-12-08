@@ -28,6 +28,9 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
             <Text className="flex-1 text-lg font-semibold text-card-foreground">
               {item.name}
             </Text>
+            <View
+              className={`rounded-full px-3 py-1 ${priorityPillBg[item.priority]}`}
+            ></View>
           </View>
         </View>
         <Text>PendingItemsCard</Text>
