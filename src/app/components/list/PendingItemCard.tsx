@@ -52,7 +52,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
                 updateQuantity(item.id, Math.max(1, item.quantity - 1))
               }
             >
-              <FontAwesome6 />
+              <FontAwesome6 name="minus" size={12} color="#3b5a4a" />
             </Pressable>
             <Text>{item.quantity}</Text>
             <Pressable>
