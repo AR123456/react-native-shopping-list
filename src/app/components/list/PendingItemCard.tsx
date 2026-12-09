@@ -45,6 +45,15 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
               </Text>
             </View>
           </View>
+          <View className="mt-3 flex-row items-center gap-2">
+            <Pressable>
+              <FontAwesome6 />
+            </Pressable>
+            <Text>{item.quantity}</Text>
+            <Pressable>
+              <FontAwesome6></FontAwesome6>
+            </Pressable>
+          </View>
         </View>
         <Text>PendingItemsCard</Text>
       </View>
