@@ -63,7 +63,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
             </Pressable>
           </View>
         </View>
-        <Text>PendingItemsCard</Text>
+        {/* <Text>PendingItemsCard</Text> */}
       </View>
     </View>
   );
