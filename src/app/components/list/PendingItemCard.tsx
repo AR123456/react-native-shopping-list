@@ -63,7 +63,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
             </Pressable>
           </View>
         </View>
-        {/* <Text>PendingItemsCard</Text> */}
+        <Pressable className="h-9 w-9 items-center justify-center rounded-x1 bg-destructive"></Pressable>
       </View>
     </View>
   );
