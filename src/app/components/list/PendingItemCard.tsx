@@ -63,7 +63,12 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
             </Pressable>
           </View>
         </View>
-        <Pressable className="h-9 w-9 items-center justify-center rounded-x1 bg-destructive"></Pressable>
+        <Pressable
+          className="h-9 w-9 items-center justify-center rounded-x1 bg-destructive"
+          onPress={() => removeItem(item.id)}
+        >
+          <FontAwesome6 name="trash" size={13} color="#d45f58" />
+        </Pressable>
       </View>
     </View>
   );
