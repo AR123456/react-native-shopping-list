@@ -7,6 +7,7 @@ import { SafeAreaView } from "react-native-safe-area-context";
 import TabsScreenBackground from "../components/TabsScreenBackground";
 import ListHeroCard from "../components/list/ListHeroCard";
 import PendingItemCard from "../components/list/PendingItemCard";
+import  CompletedItems from "../components/list/CompletedItems";
 export default function ListScreen() {
   // const { user } = useUser();
   // const { signOut } = useClerk();
@@ -45,7 +46,8 @@ export default function ListScreen() {
         <PendingItemCard key={item.id} item={item} />
       ))}
 
-      <CompletedItems /> */}
+        <CompletedItems /> */}
+        <CompletedItems/>
     </ScrollView>
   );
 }
