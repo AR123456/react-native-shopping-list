@@ -59,7 +59,7 @@ const PendingItemCard = ({ item }: { item: GroceryItem }) => {
               className="h-8 w-8 items-center justify-center rounded-xl border border-border bg-muted"
               onPress={() => updateQuantity(item.id, item.quantity + 1)}
             >
-              <FontAwesome6></FontAwesome6>
+              <FontAwesome6 name="plus" size={12} color="#3b5a4a" />
             </Pressable>
           </View>
         </View>
