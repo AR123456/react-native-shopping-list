@@ -16,14 +16,14 @@ const CompletedItems = () => {
           key={item.id}
           className="mt-3 flex-row items-center justify-between rounded-2xl border border-border bg-card px-3 py-2"
         >
-            <View>
-            <View>
+             
+                    <View className="flex-row items-center gap-2">
                 <Pressable>
                     <FontAwesome6></FontAwesome6>
                 </Pressable>
                 <Text>Item name</Text>
             </View>
-        </View>
+       
         <Pressable>
             <FontAwesome6></FontAwesome6>
         </Pressable>
