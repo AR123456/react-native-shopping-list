@@ -18,7 +18,7 @@ export default function ListScreen() {
   return (
     <ScrollView
       className="flex-1 bg-background py-4"
-      showsVerticalScrollIndicator={false}
+      showsVerticalScrollIndicator={true}
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
       <Text> Hey !</Text>

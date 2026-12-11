@@ -9,8 +9,8 @@ const CompletedItems = () => {
     if(!completedItems.length) return null; 
 
   return (
-    <View>
-      <Text>CompletedItems</Text>
+    <View className="mt-3 rounded-3xl border border-border bg-secondary p-4">
+      <Text className="text-sm font-semibold uppercase tracking-[1px] text-secondary-foreground"  >Completed</Text>
     </View>
   )
 }
