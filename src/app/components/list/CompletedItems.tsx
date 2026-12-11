@@ -5,7 +5,8 @@ import React from 'react'
 
 const CompletedItems = () => {
     const {removeItem,togglePurchased,items}=useGroceryStore();
-    
+    const completedItems  =items.filter((item)=>item.purchased)
+
   return (
     <View>
       <Text>CompletedItems</Text>
