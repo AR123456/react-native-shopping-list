@@ -11,6 +11,20 @@ const CompletedItems = () => {
   return (
     <View className="mt-3 rounded-3xl border border-border bg-secondary p-4">
       <Text className="text-sm font-semibold uppercase tracking-[1px] text-secondary-foreground"  >Completed</Text>
+      {completedItems.map(item)=>(
+        <View>
+            <View>
+                <Pressable>
+                    <FontAwesome6></FontAwesome6>
+                </Pressable>
+                <Text>Item name</Text>
+            </View>
+        </View>
+        <Pressable>
+            <FontAwesome6></FontAwesome6>
+        </Pressable>
+      ))}
+        
     </View>
   )
 }
