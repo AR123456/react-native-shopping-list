@@ -29,7 +29,10 @@ const CompletedItems = () => {
             </Text>
             </View>
        
-        <Pressable>
+     <Pressable
+            onPress={() => removeItem(item.id)}
+            className="h-8 w-8 items-center justify-center rounded-xl bg-destructive"
+          >
             <FontAwesome6></FontAwesome6>
         </Pressable>
         </View>
