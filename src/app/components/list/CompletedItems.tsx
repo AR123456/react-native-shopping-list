@@ -18,7 +18,10 @@ const CompletedItems = () => {
         >
              
                     <View className="flex-row items-center gap-2">
-                <Pressable>
+                   <Pressable
+              onPress={() => togglePurchased(item.id)}
+              className="h-6 w-6 items-center justify-center rounded-full bg-primary"
+            >
                     <FontAwesome6></FontAwesome6>
                 </Pressable>
                 <Text>Item name</Text>
