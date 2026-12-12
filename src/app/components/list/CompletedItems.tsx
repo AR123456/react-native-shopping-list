@@ -22,7 +22,7 @@ const CompletedItems = () => {
               onPress={() => togglePurchased(item.id)}
               className="h-6 w-6 items-center justify-center rounded-full bg-primary"
             >
-                    <FontAwesome6></FontAwesome6>
+                    <FontAwesome6 name="check" size={12} color="#ffffff" />
                 </Pressable>
                 <Text>Item name</Text>
             </View>
