@@ -33,7 +33,7 @@ const CompletedItems = () => {
             onPress={() => removeItem(item.id)}
             className="h-8 w-8 items-center justify-center rounded-xl bg-destructive"
           >
-            <FontAwesome6></FontAwesome6>
+        <FontAwesome6 name="trash" size={12} color="#d45f58" />
         </Pressable>
         </View>
         
