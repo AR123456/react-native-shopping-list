@@ -24,6 +24,7 @@ export default function ListScreen() {
       renderItem={({ item }) => <PendingItemCard item={item} />}
       contentContainerStyle={{ padding: 20, gap: 14 }}
       // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
+      contentInsetAdjustmentBehavior={"automatic"}
     >
       <Text> Hey !</Text>
       <TabsScreenBackground />
