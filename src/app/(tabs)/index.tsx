@@ -19,6 +19,7 @@ export default function ListScreen() {
   return (
     <FlatList
       className="flex-1 bg-background"
+      data={pendingItems}
 
       contentContainerStyle={{ padding: 20, gap: 14 }}
       // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
