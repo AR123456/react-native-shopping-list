@@ -20,6 +20,7 @@ export default function ListScreen() {
     <FlatList
       className="flex-1 bg-background"
       data={pendingItems}
+      keyExtractor={(item) => item.id}
 
       contentContainerStyle={{ padding: 20, gap: 14 }}
       // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
