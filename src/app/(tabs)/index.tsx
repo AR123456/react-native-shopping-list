@@ -18,9 +18,10 @@ export default function ListScreen() {
   const pendingItems = items.filter((item) => !item.purchased);
   return (
     <FlatList
-      className="flex-1 bg-background py-4"
+      className="flex-1 bg-background"
 
-      contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
+      contentContainerStyle={{ padding: 20, gap: 14 }}
+      // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
     >
       <Text> Hey !</Text>
       <TabsScreenBackground />
