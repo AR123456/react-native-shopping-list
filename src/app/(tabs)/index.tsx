@@ -8,6 +8,7 @@ import TabsScreenBackground from "../components/TabsScreenBackground";
 import ListHeroCard from "../components/list/ListHeroCard";
 import PendingItemCard from "../components/list/PendingItemCard";
 import CompletedItems from "../components/list/CompletedItems";
+import { FlatList } from "react-native-reanimated/lib/typescript/Animated";
 export default function ListScreen() {
   // const { user } = useUser();
   // const { signOut } = useClerk();
@@ -16,9 +17,9 @@ export default function ListScreen() {
   // items not yet purchased
   const pendingItems = items.filter((item) => !item.purchased);
   return (
-    <ScrollView
+    <FlatList
       className="flex-1 bg-background py-4"
-      showsVerticalScrollIndicator={true}
+
       contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
     >
       <Text> Hey !</Text>
@@ -39,7 +40,7 @@ export default function ListScreen() {
       ))}
 
       <CompletedItems />
-    </ScrollView>
+    </FlatList>
   );
 }
 
