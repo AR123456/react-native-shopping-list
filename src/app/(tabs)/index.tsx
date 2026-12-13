@@ -21,7 +21,7 @@ export default function ListScreen() {
       className="flex-1 bg-background"
       data={pendingItems}
       keyExtractor={(item) => item.id}
-
+      renderItem={({ item }) => <PendingItemCard item={item} />}
       contentContainerStyle={{ padding: 20, gap: 14 }}
       // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
     >
