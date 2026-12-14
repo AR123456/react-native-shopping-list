@@ -1,14 +1,13 @@
 // TBD content
-import { useGroceryStore } from "@/store/grocery-store";
-import { Pressable, Text, ScrollView, View } from "react-native";
-import { Link } from "expo-router";
-import { Show, useClerk, useUser } from "@clerk/expo";
-import { SafeAreaView } from "react-native-safe-area-context";
-import TabsScreenBackground from "../components/TabsScreenBackground";
-import ListHeroCard from "../components/list/ListHeroCard";
 import PendingItemCard from "../components/list/PendingItemCard";
+import { useGroceryStore } from "@/store/grocery-store";
+import { Text, FlatList, View } from "react-native";
+
 import CompletedItems from "../components/list/CompletedItems";
-import { FlatList } from "react-native-reanimated/lib/typescript/Animated";
+
+import ListHeroCard from "../components/list/ListHeroCard";
+
+import TabsScreenBackground from "../components/TabsScreenBackground";
 export default function ListScreen() {
   // const { user } = useUser();
   // const { signOut } = useClerk();
