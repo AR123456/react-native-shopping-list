@@ -40,7 +40,7 @@ export default function ListScreen() {
         </View>
       }
       ListFooterComponent={<CompletedItems />}
-    ></FlatList>
+    />
   );
 }
 
