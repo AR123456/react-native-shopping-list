@@ -29,25 +29,17 @@ export default function ListScreen() {
         <View>
           <TabsScreenBackground />
           <ListHeroCard />
+          <View className="flex-row items-center justify-between px-1">
+            <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
+              Shopping items
+            </Text>
+            <Text className="text-sm text-muted-foreground">
+              {pendingItems.length} active
+            </Text>
+          </View>
         </View>
       }
     >
-      <Text> Hey !</Text>
-
-      {/* show active items  */}
-      <View className="flex-row items-center justify-between px-1">
-        <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
-          Shopping items
-        </Text>
-        <Text className="text-sm text-muted-foreground">
-          {pendingItems.length} active
-        </Text>
-      </View>
-      {/* show a list of item cards  */}
-      {pendingItems.map((item) => (
-        <PendingItemCard key={item.id} item={item} />
-      ))}
-
       <CompletedItems />
     </FlatList>
   );
