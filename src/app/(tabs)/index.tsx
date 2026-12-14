@@ -9,8 +9,6 @@ import ListHeroCard from "../components/list/ListHeroCard";
 
 import TabsScreenBackground from "../components/TabsScreenBackground";
 export default function ListScreen() {
-  // const { user } = useUser();
-  // const { signOut } = useClerk();
   // get stuff from store
   const { items } = useGroceryStore();
   // items not yet purchased
@@ -21,8 +19,8 @@ export default function ListScreen() {
       data={pendingItems}
       keyExtractor={(item) => item.id}
       renderItem={({ item }) => <PendingItemCard item={item} />}
-      contentContainerStyle={{ padding: 20, gap: 14 }}
-      // contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
+      // contentContainerStyle={{ padding: 20, gap: 14 }}
+      contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
       contentInsetAdjustmentBehavior={"automatic"}
       ListHeaderComponent={
         <View>
