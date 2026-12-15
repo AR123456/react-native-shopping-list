@@ -41,28 +41,3 @@ export default function ListScreen() {
     />
   );
 }
-
-// <ScrollView
-//   className="flex-1 bg-background py-4"
-//   showsVerticalScrollIndicator={true}
-//   contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
-// >
-//   <Text> Hey !</Text>
-//   <TabsScreenBackground />
-//   <ListHeroCard />
-//   {/* show active items  */}
-//   <View className="flex-row items-center justify-between px-1">
-//     <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
-//       Shopping items
-//     </Text>
-//     <Text className="text-sm text-muted-foreground">
-//       {pendingItems.length} active
-//     </Text>
-//   </View>
-//   {/* show a list of item cards  */}
-//   {pendingItems.map((item) => (
-//     <PendingItemCard key={item.id} item={item} />
-//   ))}
-
-//      <CompletedItems />
-// </ScrollView>
