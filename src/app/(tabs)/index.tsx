@@ -37,6 +37,7 @@ export default function ListScreen() {
           </View>
         </View>
       }
+      ListEmptyComponent={<Text>Add some items to your list !</Text>}
       ListFooterComponent={<CompletedItems />}
     />
   );
