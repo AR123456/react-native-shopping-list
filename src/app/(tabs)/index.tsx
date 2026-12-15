@@ -18,9 +18,10 @@ export default function ListScreen() {
       className="flex-1 bg-background"
       data={pendingItems}
       keyExtractor={(item) => item.id}
+      // get each item and pass to Pending item card.
       renderItem={({ item }) => <PendingItemCard item={item} />}
-      // contentContainerStyle={{ padding: 20, gap: 14 }}
       contentContainerStyle={{ padding: 20, gap: 14, paddingBottom: 150 }}
+      //so header is not sticky
       contentInsetAdjustmentBehavior={"automatic"}
       ListHeaderComponent={
         <View>
