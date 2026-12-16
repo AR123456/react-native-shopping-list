@@ -1,6 +1,7 @@
 import { useGroceryStore } from "@/store/grocery-store";
-import { View, Text } from "react-native";
+import { View, Text, ScrollView } from "react-native";
 import React from "react";
+// import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 
 const PlannerScreen = () => {
   const { items } = useGroceryStore();
@@ -13,12 +14,12 @@ const PlannerScreen = () => {
     .filter((item) => !item.purchased)
     .reduce((sum, item) => sum + item.quantity, 0);
   return (
-    <View>
+    <ScrollView className="flex-1 bg-background py-4">
       <Text className="text-black">PlannerScreen </Text>
       <Text> {totalQuantity}</Text>
       <Text> {pendingCount}</Text>
       <Text> {highPriorityCount}</Text>
-    </View>
+    </ScrollView>
   );
 };
 
