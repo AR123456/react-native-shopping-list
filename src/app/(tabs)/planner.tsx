@@ -14,7 +14,10 @@ const PlannerScreen = () => {
     .reduce((sum, item) => sum + item.quantity, 0);
   return (
     <View>
-      <Text className="text-black">PlannerScreen</Text>
+      <Text className="text-black">PlannerScreen </Text>
+      <Text> {totalQuantity}</Text>
+      <Text> {pendingCount}</Text>
+      <Text> {highPriorityCount}</Text>
     </View>
   );
 };
