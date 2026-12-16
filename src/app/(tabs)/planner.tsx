@@ -9,7 +9,9 @@ const PlannerScreen = () => {
   const highPriorityCount = items.filter(
     (item) => !item.purchased && item.priority === "high",
   ).length;
-
+  const totalQuantity = items
+    .filter((item) => !item.purchased)
+    .reduce((sum, item) => sum + item.quantity, 0);
   return (
     <View>
       <Text className="text-black">PlannerScreen</Text>
