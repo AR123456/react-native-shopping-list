@@ -14,7 +14,10 @@ const PlannerScreen = () => {
     .filter((item) => !item.purchased)
     .reduce((sum, item) => sum + item.quantity, 0);
   return (
-    <ScrollView className="flex-1 bg-background py-4">
+    <ScrollView
+      className="flex-1 bg-background py-4"
+      contentInsetAdjustmentBehavior="automatic"
+    >
       <Text className="text-black">PlannerScreen </Text>
       <Text> {totalQuantity}</Text>
       <Text> {pendingCount}</Text>
