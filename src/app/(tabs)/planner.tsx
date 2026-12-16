@@ -17,6 +17,8 @@ const PlannerScreen = () => {
     <ScrollView
       className="flex-1 bg-background py-4"
       contentInsetAdjustmentBehavior="automatic"
+      showsVerticalScrollIndicator={true}
+      contentContainerStyle={{ padding: 20, gap: 14 }}
     >
       <Text className="text-black">PlannerScreen </Text>
       <Text> {totalQuantity}</Text>
