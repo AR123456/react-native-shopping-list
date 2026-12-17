@@ -1,6 +1,7 @@
 import { useGroceryStore } from "@/store/grocery-store";
 import { View, Text, ScrollView } from "react-native";
 import React from "react";
+import TabsScreenBackground from "../components/TabsScreenBackground";
 // import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 
 const PlannerScreen = () => {
@@ -20,10 +21,14 @@ const PlannerScreen = () => {
       showsVerticalScrollIndicator={true}
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
-      <Text className="text-black">PlannerScreen </Text>
-      <Text> {totalQuantity}</Text>
-      <Text> {pendingCount}</Text>
-      <Text> {highPriorityCount}</Text>
+      <TabsScreenBackground />
+      {/* card view  */}
+      <View className="gap-4 rounded-3xl border border-border bg-card/70 p-5">
+        <Text className="text-black">PlannerScreen </Text>
+        <Text> {totalQuantity}</Text>
+        <Text> {pendingCount}</Text>
+        <Text> {highPriorityCount}</Text>
+      </View>
     </ScrollView>
   );
 };
