@@ -24,10 +24,17 @@ const PlannerScreen = () => {
       <TabsScreenBackground />
       {/* card view  */}
       <View className="gap-4 rounded-3xl border border-border bg-card/70 p-5">
-        <Text className="text-black">PlannerScreen </Text>
-        <Text> {totalQuantity}</Text>
-        <Text> {pendingCount}</Text>
-        <Text> {highPriorityCount}</Text>
+        {/* card header  */}
+        <View className="flex-row items-start justify-between">
+          <Text className="text-black">PlannerScreen </Text>
+        </View>
+        {/* stat views */}
+        <View className="flex-row gap-2">
+          <Text> {pendingCount}</Text>
+          <Text> {totalQuantity}</Text>
+
+          <Text> {highPriorityCount}</Text>
+        </View>
       </View>
     </ScrollView>
   );
