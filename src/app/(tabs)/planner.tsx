@@ -32,7 +32,12 @@ const PlannerScreen = () => {
         <View className="flex-row gap-2">
           {/* pending view  */}
           <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
-            <Text> {pendingCount}</Text>
+            <Text className="text-xs font-medium uppercase tracking-[1px] text-muted-foreground">
+              Pending
+            </Text>
+            <Text className="mt-1 text-xl font-bold text-foreground">
+              {pendingCount}
+            </Text>
           </View>
           <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
             <Text> {totalQuantity}</Text>
