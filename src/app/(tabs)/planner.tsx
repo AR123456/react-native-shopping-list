@@ -30,7 +30,10 @@ const PlannerScreen = () => {
         </View>
         {/* stat views */}
         <View className="flex-row gap-2">
-          <Text> {pendingCount}</Text>
+          {/* pending view  */}
+          <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
+            <Text> {pendingCount}</Text>
+          </View>
           <Text> {totalQuantity}</Text>
 
           <Text> {highPriorityCount}</Text>
