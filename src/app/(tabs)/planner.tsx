@@ -34,9 +34,12 @@ const PlannerScreen = () => {
           <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
             <Text> {pendingCount}</Text>
           </View>
-          <Text> {totalQuantity}</Text>
-
-          <Text> {highPriorityCount}</Text>
+          <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
+            <Text> {totalQuantity}</Text>
+          </View>
+          <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
+            <Text> {highPriorityCount}</Text>
+          </View>
         </View>
       </View>
     </ScrollView>
