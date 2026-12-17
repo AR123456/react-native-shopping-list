@@ -39,15 +39,22 @@ const PlannerScreen = () => {
               {pendingCount}
             </Text>
           </View>
-          <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
-            <Text> {totalQuantity}</Text>
-          </View>
+
           <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
             <Text className="text-xs font-medium uppercase tracking-[1px] text-muted-foreground">
               High Priority
             </Text>
             <Text className="mt-1 text-xl font-bold text-foreground">
               {highPriorityCount}
+            </Text>
+          </View>
+
+          <View className="flex-1 rounded-2xl border border-border bg-background/80 p-3">
+            <Text className="text-xs font-medium uppercase tracking-[1px] text-muted-foreground">
+              Units
+            </Text>
+            <Text className="mt-1 text-xl font-bold text-foreground">
+              {totalQuantity}
             </Text>
           </View>
         </View>
