@@ -26,7 +26,12 @@ const PlannerScreen = () => {
       <View className="gap-4 rounded-3xl border border-border bg-card/70 p-5">
         {/* card header  */}
         <View className="flex-row items-start justify-between">
-          <Text className="text-black">PlannerScreen </Text>
+          <View className="Flex-1 pr-4">
+            <Text className="text-xs font-semibold uppercase tracking-[1.2px] text-muted-foreground">
+              Grocery planner
+            </Text>
+          </View>
+          {/* plan smarter shop clamer */}
         </View>
         {/* stat views */}
         <View className="flex-row gap-2">
