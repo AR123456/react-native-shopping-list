@@ -1,6 +1,6 @@
 import { useGroceryStore } from "@/store/grocery-store";
 import { View, Text, ScrollView } from "react-native";
-import React from "react";
+import { FontAwesome6 } from "@expo/vector-icons";
 import TabsScreenBackground from "../components/TabsScreenBackground";
 // import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 
@@ -26,7 +26,7 @@ const PlannerScreen = () => {
       <View className="gap-4 rounded-3xl border border-border bg-card/70 p-5">
         {/* card header  */}
         <View className="flex-row items-start justify-between">
-          <View className="Flex-1 pr-4">
+          <View className="flex-1 pr-4">
             <Text className="text-xs font-semibold uppercase tracking-[1.2px] text-muted-foreground">
               Grocery planner
             </Text>
@@ -39,6 +39,13 @@ const PlannerScreen = () => {
             </Text>
           </View>
           {/* wand with sparkles  */}
+          <View className="h-12 w-12 items-center justify-center rounded-2xl bg-primary">
+            <FontAwesome6
+              name="wand-magic-sparkles"
+              size={18}
+              color="#ffffff"
+            />
+          </View>
         </View>
         {/* stat views */}
         <View className="flex-row gap-2">
