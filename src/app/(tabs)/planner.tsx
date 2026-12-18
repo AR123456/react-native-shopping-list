@@ -78,6 +78,8 @@ const PlannerScreen = () => {
           </View>
         </View>
       </View>
+      {/* <PlannerHeroImage /> */}
+      {/* view- build list  */}
     </ScrollView>
   );
 };
