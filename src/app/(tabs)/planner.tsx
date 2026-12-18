@@ -22,7 +22,7 @@ const PlannerScreen = () => {
       contentContainerStyle={{ padding: 20, gap: 14 }}
     >
       <TabsScreenBackground />
-      {/* card view  */}
+
       <View className="gap-4 rounded-3xl border border-border bg-card/70 p-5">
         {/* card header  */}
         <View className="flex-row items-start justify-between">
