@@ -33,6 +33,10 @@ const PlannerScreen = () => {
             <Text className="mt-1 text-3xl font-bold leading-9 text-foreground">
               Plan smarter, shop calmer.
             </Text>
+            <Text className="mt-2 text-sm leading-5 text-muted-foreground">
+              Organize your next grocery run with categories, quantities, and
+              priority in one place.
+            </Text>
           </View>
           {/* wand with sparkles  */}
         </View>
