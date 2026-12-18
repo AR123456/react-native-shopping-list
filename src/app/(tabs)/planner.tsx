@@ -30,8 +30,11 @@ const PlannerScreen = () => {
             <Text className="text-xs font-semibold uppercase tracking-[1.2px] text-muted-foreground">
               Grocery planner
             </Text>
+            <Text className="mt-1 text-3xl font-bold leading-9 text-foreground">
+              Plan smarter, shop calmer.
+            </Text>
           </View>
-          {/* plan smarter shop clamer */}
+          {/* wand with sparkles  */}
         </View>
         {/* stat views */}
         <View className="flex-row gap-2">
