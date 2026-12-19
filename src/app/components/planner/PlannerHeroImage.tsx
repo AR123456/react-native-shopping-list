@@ -4,8 +4,8 @@ import React from "react";
 
 const PlannerHeroImage = () => {
   return (
-    <View>
-      <Text>PlannerHeroImage</Text>
+    <View className="overflow-hidden rounded-[30px] border border-border bg-card">
+      <Image source={require("../../../assets/images.hero.png")} />
     </View>
   );
 };
