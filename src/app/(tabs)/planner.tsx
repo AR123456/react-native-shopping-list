@@ -2,6 +2,7 @@ import { useGroceryStore } from "@/store/grocery-store";
 import { View, Text, ScrollView } from "react-native";
 import { FontAwesome6 } from "@expo/vector-icons";
 import TabsScreenBackground from "../components/TabsScreenBackground";
+import PlannerHeroImage from "../components/planner/PlannerHeroImage";
 // import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 
 const PlannerScreen = () => {
@@ -78,7 +79,7 @@ const PlannerScreen = () => {
           </View>
         </View>
       </View>
-      {/* <PlannerHeroImage /> */}
+      <PlannerHeroImage />
       <View className="px-1">
         <Text className="text-sm font-semibold uppercase tracking-[1px] text-muted-foreground">
           Build your list
