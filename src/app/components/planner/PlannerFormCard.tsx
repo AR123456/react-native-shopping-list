@@ -8,6 +8,21 @@ import { FontAwesome6 } from "@expo/vector-icons";
 import { Pressable, Text, TextInput, View } from "react-native";
 import { useState } from "react";
 // const categories and icons
+const categories: GroceryCategory[] = [
+  "Produce",
+  "Dairy",
+  "Bakery",
+  "Pantry",
+  "Snacks",
+];
+const priorities: GroceryPriority[] = ["low", "medium", "high"];
+const categoryIcons = {
+  Produce: "leaf",
+  Dairy: "cow",
+  Bakery: "bread-slice",
+  Pantry: "box-open",
+  Snacks: "cookie-bite",
+};
 const PlannerFormCard = () => {
   // component level consts
   // handle quantity change
