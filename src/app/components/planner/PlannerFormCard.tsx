@@ -32,11 +32,13 @@ const PlannerFormCard = () => {
   const [quantity, setQuantity] = useState("1");
   const [category, setCategory] = useState<GroceryCategory>("Produce");
   const [priority, setPriority] = useState<GroceryPriority>("medium");
+  // something to create ?
+  const canCreate = name.trim().length > 0;
   // handle quantity change
   // create items
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
-      <Text>PlannerFormCard</Text>
+      <Text>PlannerFormCard </Text>
     </View>
   );
 };
