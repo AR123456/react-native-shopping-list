@@ -16,13 +16,6 @@ const categories: GroceryCategory[] = [
   "Snacks",
 ];
 const priorities: GroceryPriority[] = ["low", "medium", "high"];
-const categoryIcons = {
-  Produce: "leaf",
-  Dairy: "cow",
-  Bakery: "bread-slice",
-  Pantry: "box-open",
-  Snacks: "cookie-bite",
-};
 const PlannerFormCard = () => {
   // component level consts
   // handle quantity change
