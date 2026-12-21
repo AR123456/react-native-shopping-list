@@ -39,8 +39,20 @@ const PlannerFormCard = () => {
     // this regex is used to remove all non-numeric characters from the input
     setQuantity(value.replace(/[^0-9]/g, ""));
   };
-  // handle quantity change
-  // create items
+
+  // call addItem from grocery store 
+    const createItem = async () => {
+    await addItem({
+      name: name.trim(),
+      category,
+      priority,
+      quantity: Number(quantity),
+    });
+ // reset form 
+     setName("");
+    setQuantity("1");
+    setCategory("Produce");
+    setPriority("medium");
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       <Text>PlannerFormCard </Text>
