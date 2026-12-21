@@ -26,7 +26,12 @@ const categories: GroceryCategory[] = [
 ];
 
 const PlannerFormCard = () => {
-  // component level consts
+  const { error, addItem } = useGroceryStore();
+
+  const [name, setName] = useState("");
+  const [quantity, setQuantity] = useState("1");
+  const [category, setCategory] = useState<GroceryCategory>("Produce");
+  const [priority, setPriority] = useState<GroceryPriority>("medium");
   // handle quantity change
   // create items
   return (
