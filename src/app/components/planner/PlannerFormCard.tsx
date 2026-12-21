@@ -34,6 +34,11 @@ const PlannerFormCard = () => {
   const [priority, setPriority] = useState<GroceryPriority>("medium");
   // something to create ?
   const canCreate = name.trim().length > 0;
+  // value can only be a number
+  const handleQuantityChange = (value: string) => {
+    // this regex is used to remove all non-numeric characters from the input
+    setQuantity(value.replace(/[^0-9]/g, ""));
+  };
   // handle quantity change
   // create items
   return (
