@@ -59,8 +59,38 @@ const PlannerFormCard = () => {
       {/* NAME */}
       <Text className="text-sm font-semibold text-foreground">Item name</Text>
       <View className="mt-2 flex-row items-center rounded-2xl border border-border bg-muted px-4 py-3">
-        <FontAwesome6 name="shopping-bag" size={13} color="#5b7567" />
-        <TextInput />
+        <FontAwesome6 name="bag-shopping" size={13} color="#5b7567" />
+        <TextInput
+          value={name}
+          onChangeText={setName}
+          placeholder="Ex: Blueberries"
+          className="ml-3 flex-1 text-base text-foreground"
+          placeholderTextColor="#8aa397"
+        />
+      </View>
+      {/* number  */}
+      <Text className="text-sm font-semibold text-foreground">Quantity</Text>
+      <View className="mt-2 flex-row items-center rounded-2xl border border-border bg-muted px-4 py-3">
+        <FontAwesome6 name="hashtag" size={13} color="#5b7567" />
+        <TextInput
+          value={quantity}
+          onChangeText={handleQuantityChange}
+          keyboardType="number-pad"
+          placeholder="1"
+          placeholderTextColor="#8aa397"
+          className="ml-3 flex-1 text-base text-foreground"
+        />
+      </View>
+      <Text className="text-sm font-semibold text-foreground">Item name</Text>
+      <View className="mt-2 flex-row items-center rounded-2xl border border-border bg-muted px-4 py-3">
+        <FontAwesome6 name="bag-shopping" size={13} color="#5b7567" />
+        <TextInput
+          value={name}
+          onChangeText={setName}
+          placeholder="Ex: Blueberries"
+          className="ml-3 flex-1 text-base text-foreground"
+          placeholderTextColor="#8aa397"
+        />
       </View>
     </View>
   );
