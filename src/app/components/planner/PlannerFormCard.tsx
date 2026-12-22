@@ -56,7 +56,8 @@ const PlannerFormCard = () => {
   };
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
-      <Text>PlannerFormCard </Text>
+      {/* NAME */}
+      <Text className="text-sm font-semibold text-foreground">Item name</Text>
     </View>
   );
 };
