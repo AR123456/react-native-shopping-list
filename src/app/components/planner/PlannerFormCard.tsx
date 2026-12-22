@@ -40,19 +40,20 @@ const PlannerFormCard = () => {
     setQuantity(value.replace(/[^0-9]/g, ""));
   };
 
-  // call addItem from grocery store 
-    const createItem = async () => {
+  // call addItem from grocery store
+  const createItem = async () => {
     await addItem({
       name: name.trim(),
       category,
       priority,
       quantity: Number(quantity),
     });
- // reset form 
-     setName("");
+    // reset form
+    setName("");
     setQuantity("1");
     setCategory("Produce");
     setPriority("medium");
+  };
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       <Text>PlannerFormCard </Text>
