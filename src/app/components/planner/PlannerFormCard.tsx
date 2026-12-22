@@ -58,6 +58,10 @@ const PlannerFormCard = () => {
     <View className="rounded-3xl border border-border bg-card p-4">
       {/* NAME */}
       <Text className="text-sm font-semibold text-foreground">Item name</Text>
+      <View className="mt-2 flex-row items-center rounded-2xl border border-border bg-muted px-4 py-3">
+        <FontAwesome6 name="shopping-bag" size={13} color="#5b7567" />
+        <TextInput />
+      </View>
     </View>
   );
 };
