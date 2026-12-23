@@ -98,8 +98,20 @@ const PlannerFormCard = () => {
                 active ? "bg-primary" : "bg-secondary"
               }`}
             >
-              <FontAwesome6 />
-              <Text></Text>
+              <FontAwesome6
+                name={categoryIcons[option]}
+                size={12}
+                color={active ? "#fff" : "#486856"}
+              />
+              <Text
+                className={`ml-2 text-sm font-semibold ${
+                  active
+                    ? "text-primary-foreground"
+                    : "text-secondary-foreground"
+                }`}
+              >
+                {option}
+              </Text>
             </Pressable>
           );
         })}
