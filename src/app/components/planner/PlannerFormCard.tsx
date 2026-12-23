@@ -115,8 +115,11 @@ const PlannerFormCard = () => {
             </Pressable>
           );
         })}
-        {/* TBBD Mapp pressable with font awsome in it  */}
       </View>
+      {/* PRIORITY */}
+      <Text className="mt-4 text-sm font-semibold text-foreground">
+        Priority
+      </Text>
     </View>
   );
 };
