@@ -156,6 +156,26 @@ const PlannerFormCard = () => {
           );
         })}
       </View>
+      <Pressable
+        className={`mt-5 flex-row items-center justify-center rounded-2xl py-3 ${
+          canCreate ? "bg-primary" : "bg-muted"
+        }`}
+        onPress={createItem}
+        disabled={!canCreate}
+      >
+        <FontAwesome6
+          name="plus"
+          size={14}
+          color={canCreate ? "#ffffff" : "#7a9386"}
+        />
+        <Text
+          className={`ml-2 text-base font-semibold ${
+            canCreate ? "text-primary-foreground" : "text-muted-foreground"
+          }`}
+        >
+          Add to Grocery List
+        </Text>
+      </Pressable>
     </View>
   );
 };
