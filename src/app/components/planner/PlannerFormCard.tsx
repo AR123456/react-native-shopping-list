@@ -120,6 +120,19 @@ const PlannerFormCard = () => {
       <Text className="mt-4 text-sm font-semibold text-foreground">
         Priority
       </Text>
+      <View className="mt-2 flex-row gap-2">
+        {/* priority */}
+        {priorities.map((option) => {
+          const active = option === priority;
+          const icon =
+            option === "high"
+              ? "bolt"
+              : option === "medium"
+                ? "compass"
+                : "seedling";
+          return <Text></Text>;
+        })}
+      </View>
     </View>
   );
 };
