@@ -130,7 +130,30 @@ const PlannerFormCard = () => {
               : option === "medium"
                 ? "compass"
                 : "seedling";
-          return <Text></Text>;
+          return (
+            <Pressable
+              key={option}
+              onPress={() => setPriority(option)}
+              className={`flex-1 flex-row items-center justify-center gap-2 rounded-2xl py-2 ${
+                active ? "bg-primary" : "bg-secondary"
+              }`}
+            >
+              <FontAwesome6
+                name={icon}
+                size={12}
+                color={active ? "#ffffff" : "#486856"}
+              />
+              <Text
+                className={`mt-1 text-sm font-semibold capitalize ${
+                  active
+                    ? "text-primary-foreground"
+                    : "text-secondary-foreground"
+                }`}
+              >
+                {option}
+              </Text>
+            </Pressable>
+          );
         })}
       </View>
     </View>
