@@ -91,7 +91,13 @@ const PlannerFormCard = () => {
         {categories.map((option) => {
           const active = option === category;
           return (
-            <Pressable>
+            <Pressable
+              key={option}
+              onPress={() => setCategory(option)}
+              className={`flex-row items-center rounded-full px-4 py-2 ${
+                active ? "bg-primary" : "bg-secondary"
+              }`}
+            >
               <FontAwesome6 />
               <Text></Text>
             </Pressable>
