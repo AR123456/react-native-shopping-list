@@ -26,7 +26,7 @@ export const createGroceryItem = async (input: {
     // need to match required defined in schema
     .values({
       id: crypto.randomUUID(),
-      name: input.category,
+      name: input.name,
       category: input.category,
       quantity: Math.max(1, input.quantity),
       purchased: false,
