@@ -5,7 +5,7 @@ import {
 } from "@/store/grocery-store";
 import { FontAwesome6 } from "@expo/vector-icons";
 import { useState } from "react";
-import { Pressable, Text, TextInput, View } from "react-native";
+import { Pressable, Text, TextInput, View, Alert } from "react-native";
 
 const categories: GroceryCategory[] = [
   "Produce",
@@ -56,7 +56,7 @@ const PlannerFormCard = () => {
     setCategory("Produce");
     setPriority("medium");
   };
-  console.log(name);
+
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       {/* NAME */}
