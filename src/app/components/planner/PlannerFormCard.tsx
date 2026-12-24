@@ -4,19 +4,9 @@ import {
   useGroceryStore,
 } from "@/store/grocery-store";
 import { FontAwesome6 } from "@expo/vector-icons";
-
-import { Pressable, Text, TextInput, View } from "react-native";
 import { useState } from "react";
-// const categories and icons
+import { Pressable, Text, TextInput, View } from "react-native";
 
-const priorities: GroceryPriority[] = ["low", "medium", "high"];
-const categoryIcons = {
-  Produce: "leaf",
-  Dairy: "cow",
-  Bakery: "bread-slice",
-  Pantry: "box-open",
-  Snacks: "cookie-bite",
-};
 const categories: GroceryCategory[] = [
   "Produce",
   "Dairy",
@@ -24,6 +14,15 @@ const categories: GroceryCategory[] = [
   "Pantry",
   "Snacks",
 ];
+const priorities: GroceryPriority[] = ["low", "medium", "high"];
+
+const categoryIcons = {
+  Produce: "leaf",
+  Dairy: "cow",
+  Bakery: "bread-slice",
+  Pantry: "box-open",
+  Snacks: "cookie-bite",
+};
 
 const PlannerFormCard = () => {
   const { error, addItem } = useGroceryStore();
@@ -32,15 +31,14 @@ const PlannerFormCard = () => {
   const [quantity, setQuantity] = useState("1");
   const [category, setCategory] = useState<GroceryCategory>("Produce");
   const [priority, setPriority] = useState<GroceryPriority>("medium");
-  // something to create ?
+
   const canCreate = name.trim().length > 0;
-  // value can only be a number
+
   const handleQuantityChange = (value: string) => {
     // this regex is used to remove all non-numeric characters from the input
     setQuantity(value.replace(/[^0-9]/g, ""));
   };
 
-  // call addItem from grocery store
   const createItem = async () => {
     await addItem({
       name: name.trim(),
@@ -48,12 +46,17 @@ const PlannerFormCard = () => {
       priority,
       quantity: Number(quantity),
     });
-    // reset form
+
+    // optional
+    // Alert.alert("Success", "Item created");
+
+    // reset our form
     setName("");
     setQuantity("1");
     setCategory("Produce");
     setPriority("medium");
   };
+
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       {/* NAME */}
@@ -68,7 +71,8 @@ const PlannerFormCard = () => {
           placeholderTextColor="#8aa397"
         />
       </View>
-      {/* number  */}
+
+      {/* QUANTITY */}
       <Text className="mt-4 text-sm font-semibold text-foreground">
         Quantity
       </Text>
@@ -82,8 +86,9 @@ const PlannerFormCard = () => {
           placeholderTextColor="#8aa397"
           className="ml-3 flex-1 text-base text-foreground"
         />
-        {/* category */}
       </View>
+
+      {/* CATEGORIES */}
       <Text className="mt-4 text-sm font-semibold text-foreground">
         Category
       </Text>
@@ -116,12 +121,12 @@ const PlannerFormCard = () => {
           );
         })}
       </View>
+
       {/* PRIORITY */}
       <Text className="mt-4 text-sm font-semibold text-foreground">
         Priority
       </Text>
       <View className="mt-2 flex-row gap-2">
-        {/* priority */}
         {priorities.map((option) => {
           const active = option === priority;
           const icon =
@@ -156,6 +161,7 @@ const PlannerFormCard = () => {
           );
         })}
       </View>
+
       <Pressable
         className={`mt-5 flex-row items-center justify-center rounded-2xl py-3 ${
           canCreate ? "bg-primary" : "bg-muted"
@@ -187,5 +193,4 @@ const PlannerFormCard = () => {
     </View>
   );
 };
-
 export default PlannerFormCard;
