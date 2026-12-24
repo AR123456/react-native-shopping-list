@@ -176,6 +176,14 @@ const PlannerFormCard = () => {
           Add to Grocery List
         </Text>
       </Pressable>
+
+      {error ? (
+        <View className="mt-3 rounded-2xl border border-destructive bg-destructive px-3 py-2">
+          <Text className="text-sm text-white text-center uppercase">
+            {error}
+          </Text>
+        </View>
+      ) : null}
     </View>
   );
 };
