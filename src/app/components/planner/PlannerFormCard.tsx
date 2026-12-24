@@ -56,7 +56,7 @@ const PlannerFormCard = () => {
     setCategory("Produce");
     setPriority("medium");
   };
-
+  console.log(name);
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       {/* NAME */}
