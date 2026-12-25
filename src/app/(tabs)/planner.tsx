@@ -17,7 +17,7 @@ const PlannerScreen = () => {
     .filter((item) => !item.purchased)
     .reduce((sum, item) => sum + item.quantity, 0);
   return (
-    <ScrollView
+    <KeyboardAwareScrollView
       className="flex-1 bg-background py-4"
       contentInsetAdjustmentBehavior="automatic"
       showsVerticalScrollIndicator={true}
@@ -90,7 +90,7 @@ const PlannerScreen = () => {
         </Text>
       </View>
       <PlannerFormCard />
-    </ScrollView>
+    </KeyboardAwareScrollView>
   );
 };
 
