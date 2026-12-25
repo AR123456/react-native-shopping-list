@@ -4,7 +4,7 @@ import { FontAwesome6 } from "@expo/vector-icons";
 import TabsScreenBackground from "../components/TabsScreenBackground";
 import PlannerHeroImage from "../components/planner/PlannerHeroImage";
 import PlannerFormCard from "../components/planner/PlannerFormCard";
-// import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
+import { KeyboardAwareScrollView } from "react-native-keyboard-controller";
 
 const PlannerScreen = () => {
   const { items } = useGroceryStore();
