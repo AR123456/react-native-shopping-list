@@ -18,6 +18,7 @@ const PlannerScreen = () => {
     .reduce((sum, item) => sum + item.quantity, 0);
   return (
     <KeyboardAwareScrollView
+      bottomOffset={80}
       className="flex-1 bg-background py-4"
       contentInsetAdjustmentBehavior="automatic"
       showsVerticalScrollIndicator={true}
