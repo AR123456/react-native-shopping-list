@@ -23,6 +23,7 @@ const PlannerScreen = () => {
       contentInsetAdjustmentBehavior="automatic"
       showsVerticalScrollIndicator={true}
       contentContainerStyle={{ padding: 20, gap: 14 }}
+      keyboardShouldPersistTaps="handled"
     >
       <TabsScreenBackground />
 
