@@ -1,7 +1,7 @@
 import { View, Text, ScrollView } from "react-native";
 import React from "react";
 import TabsScreenBackground from "../components/TabsScreenBackground";
-
+import UserProfile from "../components/insights/UserProfile";
 const InsightsScreen = () => {
   return (
     <ScrollView
@@ -11,6 +11,7 @@ const InsightsScreen = () => {
       contentInsetAdjustmentBehavior="automatic"
     >
       <TabsScreenBackground />
+      <UserProfile />
     </ScrollView>
   );
 };
