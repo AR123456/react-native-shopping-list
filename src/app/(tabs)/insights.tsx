@@ -1,5 +1,6 @@
 import { View, Text, ScrollView } from "react-native";
 import React from "react";
+import TabsScreenBackground from "../components/TabsScreenBackground";
 
 const InsightsScreen = () => {
   return (
@@ -9,7 +10,7 @@ const InsightsScreen = () => {
       contentContainerStyle={{ padding: 20, gap: 14 }}
       contentInsetAdjustmentBehavior="automatic"
     >
-      <Text className="text-white">iInsights</Text>
+      <TabsScreenBackground />
     </ScrollView>
   );
 };
