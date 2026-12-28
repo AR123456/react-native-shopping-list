@@ -2,7 +2,6 @@ import { useClerk, useUser } from "@clerk/expo";
 import { FontAwesome6 } from "@expo/vector-icons";
 import { Pressable, Text, View } from "react-native";
 import { Image } from "expo-image";
-import { Pressable, Text, View } from "react-native";
 
 const UserProfile = () => {
   const { signOut } = useClerk();
@@ -10,8 +9,20 @@ const UserProfile = () => {
   const email = user?.primaryEmailAddress?.emailAddress;
   const displayName = user?.fullName || email?.split("@")[0];
   return (
-    <View>
-      <Text>UserProfile</Text>
+    <View className="rounded-3xl border border-border bg-card p-4">
+      <View>
+        <View>
+          <Image />
+        </View>
+        <View>
+          <Text>Signed in as</Text>
+          <Text>{displayName}</Text>
+          <Text>{email}</Text>
+        </View>
+        <Pressable>
+          <FontAwesome6 name="right-from-bracket" size={13} color="#d45f58" />
+        </Pressable>
+      </View>
     </View>
   );
 };
