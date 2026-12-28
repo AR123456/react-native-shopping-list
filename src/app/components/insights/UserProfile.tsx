@@ -10,8 +10,8 @@ const UserProfile = () => {
   const displayName = user?.fullName || email?.split("@")[0];
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
-      <View>
-        <View>
+      <View className="flex-row items-center gap-3">
+        <View className="size-12 rounded-full overflow-hidden">
           <Image />
         </View>
         <View>
