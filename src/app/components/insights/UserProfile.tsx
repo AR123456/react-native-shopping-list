@@ -19,7 +19,10 @@ const UserProfile = () => {
           <Text>{displayName}</Text>
           <Text>{email}</Text>
         </View>
-        <Pressable>
+        <Pressable
+          onPress={() => signOut()}
+          className="h-9 w-9 items-center justify-center rounded-xl bg-destructive"
+        >
           <FontAwesome6 name="right-from-bracket" size={13} color="#d45f58" />
         </Pressable>
       </View>
