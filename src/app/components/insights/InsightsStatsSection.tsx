@@ -14,7 +14,12 @@ const InsightsStatsSection = () => {
     : 0;
   return (
     <View>
-      <Text>InsightsStatsSection</Text>
+      <Text>
+        {totalItems}
+        {completedItems}
+        {pendingItems}
+        {completionRate}
+      </Text>
     </View>
   );
 };
