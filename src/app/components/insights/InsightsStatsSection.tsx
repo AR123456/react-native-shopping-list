@@ -13,14 +13,41 @@ const InsightsStatsSection = () => {
     ? Math.round((completedItems / totalItems) * 100)
     : 0;
   return (
-    <View>
-      <Text>
-        {totalItems}
-        {completedItems}
-        {pendingItems}
-        {completionRate}
-      </Text>
-    </View>
+    <>
+      <View>
+        <View>
+          <View>
+            <FontAwesome6 />
+          </View>
+          <Text>Pending</Text>
+          <Text>{pendingItems}</Text>
+        </View>
+        <View>
+          <View>
+            <FontAwesome6 />
+          </View>
+          <Text>Completed</Text>
+          <Text>{completedItems}</Text>
+        </View>
+        <View>
+          <View>
+            <FontAwesome6 />
+          </View>
+          <Text>Total</Text>
+          <Text>{totalItems}</Text>
+        </View>
+        <View>
+          <Text>Completion Rate</Text>
+          <Text>{completionRate}%</Text>
+          <View>
+            <View
+              className="h-3 rounded-full bg-ring"
+              style={{ width: `${Math.max(2, completionRate)}%` }}
+            />
+          </View>
+        </View>
+      </View>
+    </>
   );
 };
 
