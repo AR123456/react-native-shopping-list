@@ -17,10 +17,14 @@ const UserProfile = () => {
             style={{ width: "100%", height: "100%" }}
           />
         </View>
-        <View>
-          <Text>Signed in as</Text>
-          <Text>{displayName}</Text>
-          <Text>{email}</Text>
+        <View className="flex-1">
+          <Text className="text-xs uppercase tracking-[1px] text-muted-foreground">
+            Signed in as
+          </Text>
+          <Text className="mt-1 text-lg font-bold text-foreground">
+            {displayName}
+          </Text>
+          <Text className="text-sm text-muted-foreground">{email}</Text>
         </View>
         <Pressable
           onPress={() => signOut()}
