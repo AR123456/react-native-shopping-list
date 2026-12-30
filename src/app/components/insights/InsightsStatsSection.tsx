@@ -14,9 +14,9 @@ const InsightsStatsSection = () => {
     : 0;
   return (
     <>
-      <View>
-        <View>
-          <View>
+      <View className="flex-row gap-2">
+        <View className="flex-1 rounded-3xl border border-border bg-card p-4">
+          <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
             <FontAwesome6 />
           </View>
           <Text>Pending</Text>
