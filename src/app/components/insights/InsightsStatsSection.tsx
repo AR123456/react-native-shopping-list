@@ -30,8 +30,12 @@ const InsightsStatsSection = () => {
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
             <FontAwesome6 name="check" size={18} color="#fff" />
           </View>
-          <Text>Completed</Text>
-          <Text>{completedItems}</Text>
+          <Text className="mt-3 text-xs uppercase tracking-[1px] text-muted-foreground">
+            Completed
+          </Text>
+          <Text className="mt-1 text-3xl font-extrabold text-foreground">
+            {completedItems}
+          </Text>
         </View>
         <View>
           <View>
