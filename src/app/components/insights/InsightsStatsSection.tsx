@@ -28,7 +28,7 @@ const InsightsStatsSection = () => {
         </View>
         <View className="flex-1 rounded-3xl border border-border bg-card p-4">
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
-            <FontAwesome6 />
+            <FontAwesome6 name="check" size={18} color="#fff" />
           </View>
           <Text>Completed</Text>
           <Text>{completedItems}</Text>
