@@ -17,17 +17,13 @@ const InsightsStatsSection = () => {
       <View className="flex-row gap-2">
         <View className="flex-1 rounded-3xl border border-border bg-card p-4">
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
-            <FontAwesome6 name="clock" size={18} color="#fff" />
+            <FontAwesome6 />
           </View>
-          <Text className="mt-3 text-xs uppercase tracking-[1px] text-muted-foreground">
-            Pending
-          </Text>
-          <Text className="mt-1 text-3xl font-extrabold text-foreground">
-            {pendingItems}
-          </Text>
+          <Text>Pending</Text>
+          <Text>{pendingItems}</Text>
         </View>
-        <View className="flex-1 rounded-3xl border border-border bg-card p-4">
-          <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
+        <View>
+          <View>
             <FontAwesome6 />
           </View>
           <Text>Completed</Text>
