@@ -37,8 +37,8 @@ const InsightsStatsSection = () => {
             {completedItems}
           </Text>
         </View>
-        <View>
-          <View>
+        <View className="flex-1 rounded-3xl border border-border bg-card p-4">
+          <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
             <FontAwesome6 />
           </View>
           <Text>Total</Text>
