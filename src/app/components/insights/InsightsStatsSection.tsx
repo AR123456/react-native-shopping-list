@@ -41,8 +41,12 @@ const InsightsStatsSection = () => {
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
             <FontAwesome6 name="layer-group" size={18} color="#fff" />
           </View>
-          <Text>Total</Text>
-          <Text>{totalItems}</Text>
+          <Text className="mt-3 text-xs uppercase tracking-[1px] text-muted-foreground">
+            Total
+          </Text>
+          <Text className="mt-1 text-3xl font-extrabold text-foreground">
+            {totalItems}
+          </Text>
         </View>
         <View>
           <Text>Completion Rate</Text>
