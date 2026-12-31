@@ -9,6 +9,12 @@ const categoryColors: Record<string, string> = {
 };
 
 const InsightsCategorySection = () => {
+  const { items } = useGroceryStore();
+  const total = items.length;
+  const categories = items.reduce<Record<string, number>>((acc, item) => {
+    acc[item.category] = (acc[item.category] ?? 0) + 1;
+    return acc;
+  }, {});
   return (
     <View>
       <Text>InsightsCategorySection</Text>
