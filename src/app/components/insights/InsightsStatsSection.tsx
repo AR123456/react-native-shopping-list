@@ -48,10 +48,11 @@ const InsightsStatsSection = () => {
             {totalItems}
           </Text>
         </View>
-        <View>
-          <Text>Completion Rate</Text>
-          <Text>{completionRate}%</Text>
-          <View>
+        <View className="rounded-3xl border border-border bg-card p-4">
+          <View className="flex-row items-center justify-between">
+            <Text>Completion Rate</Text>
+            <Text>{completionRate}%</Text>
+
             <View
               className="h-3 rounded-full bg-ring"
               style={{ width: `${Math.max(2, completionRate)}%` }}
