@@ -39,7 +39,7 @@ const InsightsStatsSection = () => {
         </View>
         <View className="flex-1 rounded-3xl border border-border bg-card p-4">
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
-            <FontAwesome6 />
+            <FontAwesome6 name="layer-group" size={18} color="#fff" />
           </View>
           <Text>Total</Text>
           <Text>{totalItems}</Text>
