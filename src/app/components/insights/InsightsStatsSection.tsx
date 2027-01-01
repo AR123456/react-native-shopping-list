@@ -39,25 +39,15 @@ const InsightsStatsSection = () => {
         </View>
         <View className="flex-1 rounded-3xl border border-border bg-card p-4">
           <View className="h-8 w-8 items-center justify-center rounded-xl bg-primary">
-            <FontAwesome6 name="layer-group" size={18} color="#fff" />
+            <FontAwesome6 />
           </View>
-          <Text className="mt-3 text-xs uppercase tracking-[1px] text-muted-foreground">
-            Total
-          </Text>
-          <Text className="mt-1 text-3xl font-extrabold text-foreground">
-            {totalItems}
-          </Text>
+          <Text>Total</Text>
+          <Text>{totalItems}</Text>
         </View>
-        <View className="rounded-3xl border border-border bg-card p-4">
-          <View className="flex-row items-center justify-between">
-            <Text className="text-sm font-semibold text-foreground">
-              Completion rate
-            </Text>
-            <Text className="text-sm font-semibold text-primary">
-              {completionRate}%
-            </Text>
-          </View>
-          <View className="mt-3 overflow-hidden rounded-full bg-secondary">
+        <View>
+          <Text>Completion Rate</Text>
+          <Text>{completionRate}%</Text>
+          <View>
             <View
               className="h-3 rounded-full bg-ring"
               style={{ width: `${Math.max(2, completionRate)}%` }}
