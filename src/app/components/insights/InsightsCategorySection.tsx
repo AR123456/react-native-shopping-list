@@ -21,8 +21,12 @@ const InsightsCategorySection = () => {
   return (
     <View className="rounded-3xl border border-border bg-card p-4">
       <View className="flex-row items-center justify-between">
-        <Text>Items by category </Text>
-        <Text>groups </Text>
+        <Text className="text-sm font-semibold text-foreground">
+          Items by category{" "}
+        </Text>
+        <Text className="text-xs uppercase tracking-[1px] text-muted-foreground">
+          groups{" "}
+        </Text>
       </View>
       {/* {categoryEntries.map(([category, count]) => {
         // const with percent
