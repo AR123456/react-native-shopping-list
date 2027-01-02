@@ -15,9 +15,12 @@ const InsightsCategorySection = () => {
     acc[item.category] = (acc[item.category] ?? 0) + 1;
     return acc;
   }, {});
+  const categoryEntries = Object.entries(categories).sort(
+    (a, b) => b[1] - a[1],
+  );
   return (
     <View>
-      <Text>InsightsCategorySection</Text>
+      <Text>InsightsCategorySection {categoryEntries}</Text>
     </View>
   );
 };
