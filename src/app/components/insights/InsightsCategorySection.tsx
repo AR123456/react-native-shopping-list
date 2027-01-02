@@ -28,10 +28,12 @@ const InsightsCategorySection = () => {
           {categoryEntries.length} groups
         </Text>
       </View>
-      {/* {categoryEntries.map(([category, count]) => {
-        // const with percent
-   
-      })} */}
+      {categoryEntries.map(([category, count]) => {
+        const widthPercent = total
+          ? Math.max(10, Math.round((count / total) * 100))
+          : 10;
+        return <View></View>;
+      })}
       {/*  cat length return  */}
     </View>
   );
