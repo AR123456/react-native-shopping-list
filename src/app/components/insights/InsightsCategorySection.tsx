@@ -25,7 +25,7 @@ const InsightsCategorySection = () => {
           Items by category{" "}
         </Text>
         <Text className="text-xs uppercase tracking-[1px] text-muted-foreground">
-          groups{" "}
+          {categoryEntries.length} groups
         </Text>
       </View>
       {/* {categoryEntries.map(([category, count]) => {
