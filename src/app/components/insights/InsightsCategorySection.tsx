@@ -20,7 +20,15 @@ const InsightsCategorySection = () => {
   );
   return (
     <View>
-      <Text>InsightsCategorySection {categoryEntries}</Text>
+      <View>
+        <Text>Items by category </Text>
+        <Text>groups </Text>
+      </View>
+      {/* {categoryEntries.map(([category, count]) => {
+        // const with percent
+   
+      })} */}
+      {/*  cat length return  */}
     </View>
   );
 };
