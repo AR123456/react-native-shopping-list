@@ -19,8 +19,8 @@ const InsightsCategorySection = () => {
     (a, b) => b[1] - a[1],
   );
   return (
-    <View>
-      <View>
+    <View className="rounded-3xl border border-border bg-card p-4">
+      <View className="flex-row items-center justify-between">
         <Text>Items by category </Text>
         <Text>groups </Text>
       </View>
